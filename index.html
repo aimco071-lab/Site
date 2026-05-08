@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#0f172a,#1e293b,#111827);
+      color:white;
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    /* HEADER */
+    .hero{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:40px;
+      flex-wrap:wrap;
+      margin-top:40px;
+    }
+
+    .hero-text{
+      flex:1;
+    }
+
+    .hero-text h1{
+      font-size:55px;
+      line-height:1.1;
+      margin-bottom:15px;
+    }
+
+    .hero-text h1 span{
+      color:#38bdf8;
+    }
+
+    .hero-text p{
+      color:#cbd5e1;
+      line-height:1.8;
+      margin-bottom:25px;
+      font-size:18px;
+    }
+
+    .btns{
+      display:flex;
+      gap:15px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:14px 28px;
+      border:none;
+      border-radius:12px;
+      cursor:pointer;
+      font-size:16px;
+      font-weight:600;
+      transition:0.3s;
+      text-decoration:none;
+    }
+
+    .btn-primary{
+      background:#38bdf8;
+      color:#0f172a;
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-3px);
+      background:#0ea5e9;
+    }
+
+    .btn-outline{
+      border:2px solid #38bdf8;
+      color:#38bdf8;
+      background:transparent;
+    }
+
+    .btn-outline:hover{
+      background:#38bdf8;
+      color:#0f172a;
+    }
+
+    .hero-image{
+      flex:1;
+      display:flex;
+      justify-content:center;
+    }
+
+    .hero-image img{
+      width:320px;
+      height:320px;
+      object-fit:cover;
+      border-radius:50%;
+      border:5px solid #38bdf8;
+      box-shadow:0 0 40px rgba(56,189,248,0.5);
+    }
+
+    /* CARDS */
+    .section-title{
+      margin:80px 0 30px;
+      font-size:32px;
+      text-align:center;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.05);
+      padding:30px;
+      border-radius:20px;
+      backdrop-filter:blur(10px);
+      transition:0.3s;
+      border:1px solid rgba(255,255,255,0.08);
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border-color:#38bdf8;
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#38bdf8;
+    }
+
+    .card p{
+      color:#cbd5e1;
+      line-height:1.7;
+    }
+
+    /* SOCIAL */
+    .socials{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      margin-top:30px;
+      flex-wrap:wrap;
+    }
+
+    .socials a{
+      text-decoration:none;
+      color:white;
+      background:#1e293b;
+      padding:14px 20px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .socials a:hover{
+      background:#38bdf8;
+      color:#0f172a;
+    }
+
+    footer{
+      margin-top:80px;
+      text-align:center;
+      padding:30px 0;
+      color:#94a3b8;
+      border-top:1px solid rgba(255,255,255,0.1);
+    }
+
+    @media(max-width:768px){
+      .hero-text h1{
+        font-size:42px;
+      }
+
+      .hero{
+        text-align:center;
+      }
+
+      .btns{
+        justify-content:center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-text">
+        <h1>Xin chào, tôi là <span>Tên Của Bạn</span></h1>
+
+        <p>
+          Đây là website profile cá nhân của tôi.
+          Tôi chia sẻ thông tin, kỹ năng, dự án và các mạng xã hội tại đây.
+        </p>
+
+        <div class="btns">
+          <a href="#about" class="btn btn-primary">Về Tôi</a>
+          <a href="#contact" class="btn btn-outline">Liên Hệ</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://i.imgur.com/8Km9tLL.png" alt="avatar">
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <h2 class="section-title" id="about">Giới Thiệu</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>👨‍💻 Kỹ Năng</h3>
+        <p>
+          HTML, CSS, JavaScript, UI Design,
+          lập trình web và sáng tạo nội dung.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🚀 Dự Án</h3>
+        <p>
+          Thiết kế website, portfolio cá nhân,
+          landing page và nhiều sản phẩm sáng tạo khác.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🎯 Mục Tiêu</h3>
+        <p>
+          Phát triển bản thân mỗi ngày,
+          tạo ra những sản phẩm đẹp và hữu ích.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- CONTACT -->
+    <h2 class="section-title" id="contact">Mạng Xã Hội</h2>
+
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">GitHub</a>
+    </div>
+
+    <footer>
+      © 2026 - Website Profile Cá Nhân
+    </footer>
+
+  </div>
+
+</body>
+</html>
